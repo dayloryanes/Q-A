@@ -6,3 +6,5 @@
 4. Do we create a branch per user story or per task? Is there a specific branch naming convention?
 5. Do we submit a pull request per story or per task? How do we handle code reviews and approvals?
 6. Do we link our branches, commits, and pull requests to the user story or to the individual tasks?
+
+Inspect the current Git repository. Report the current branch, remote repository, working tree status, and available branches. Do not modify any files, create branches, commit, push, or change any Git configuration.
